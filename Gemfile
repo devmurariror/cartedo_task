@@ -52,4 +52,4 @@ gem "cancancan", "~> 3.6"
 gem "serializer", "~> 1.0"
 gem 'active_model_serializers'
 
-gem "rspec-rails", "~> 7.1"
+gem "rspec-rails", "~> 8.0"
